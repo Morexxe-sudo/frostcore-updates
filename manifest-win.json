@@ -1,49 +1,45 @@
 {
- "version": "2.25.0",
+ "version": "2.25.1",
  "notes": [
-  "CSV files open as a table: type rows in, add or rename columns, paste from Excel, filter and sort",
-  "Programs that use a CSV keep working when you add a column, and Frost Code shows how to read it (row[\"city\"])",
-  "SQLite databases open as their tables, with a SQL box that runs your queries",
-  "When your program writes the CSV you have open, the new rows show up right away",
-  "Settings has a Check for updates button, and updates resume if the internet drops"
+  "Arabic menus show every letter whole: the dots under \u064a, \u0628 and \u062c are no longer cut off",
+  "Arabic in the terminal is larger and matches the rest of the app",
+  "The run timer holds still while it counts, and its mountain icon now matches the app icon"
  ],
- "base": "https://github.com/Morexxe-sudo/frostcore-updates/releases/download/v2.25.0/",
+ "base": "https://github.com/Morexxe-sudo/frostcore-updates/releases/download/v2.25.1/",
  "packs": [
   {
    "from": "2.22.0",
-   "name": "FROSTCORE-2.22.0-to-2.25.0-win.fcpk",
-   "size": 85601551,
-   "sha256": "ff9e68d033bc5ae111129d79c9f9f1b544d36d650a9d215d636336e799d38517"
-  },
-  {
-   "from": "2.22.1",
-   "name": "FROSTCORE-2.22.1-to-2.25.0-win.fcpk",
-   "size": 8002192,
-   "sha256": "8def989fb0f4667c2ad04b8c94d910143c10938ffcf451b854e32363fab55840"
+   "name": "FROSTCORE-2.22.0-to-2.25.1-win.fcpk",
+   "size": 85651265,
+   "sha256": "89e84e6d909899440f58f5e0be64f038ef61bbd61749d91799a82241b25c25c7"
   },
   {
    "from": "2.23.0",
-   "name": "FROSTCORE-2.23.0-to-2.25.0-win.fcpk",
-   "size": 1947648,
-   "sha256": "9528c94aa62e53baa38de89aca196cee43144274933c6aff0ecc607c2ef34029"
+   "name": "FROSTCORE-2.23.0-to-2.25.1-win.fcpk",
+   "size": 1983100,
+   "sha256": "5f677e239cf5be93ad427acb722658e9a6885c2acaa4fd113baad89c98e9a270"
   },
   {
    "from": "2.24.0",
-   "name": "FROSTCORE-2.24.0-to-2.25.0-win.fcpk",
-   "size": 1739665,
-   "sha256": "aad812bc7393470f9950c7ea14ab9871fefe0519a7616e7065b6b48d044b0258"
+   "name": "FROSTCORE-2.24.0-to-2.25.1-win.fcpk",
+   "size": 1774900,
+   "sha256": "83ca0d6efb78b08851b0b118089a9deecf59c34b9d56c0735e37979beb6ae95b"
+  },
+  {
+   "from": "2.25.0",
+   "name": "FROSTCORE-2.25.0-to-2.25.1-win.fcpk",
+   "size": 1760286,
+   "sha256": "742594ee6a79e0c8e31de065faafcae5f1dd0ff2d9509a76da70595a785f5a31"
   }
  ],
  "notes_ar": [
-  "\u062a\u064f\u0641\u062a\u062d \u0645\u0644\u0641\u0627\u062a CSV \u062c\u062f\u0648\u0644\u064b\u0627: \u0627\u0643\u062a\u0628 \u0627\u0644\u0635\u0641\u0648\u0641\u060c \u0648\u0623\u0636\u0641 \u0627\u0644\u0623\u0639\u0645\u062f\u0629 \u0623\u0648 \u0623\u0639\u062f \u062a\u0633\u0645\u064a\u062a\u0647\u0627\u060c \u0648\u0627\u0644\u0635\u0642 \u0645\u0646 Excel\u060c \u0648\u0635\u0641\u0650\u0651 \u0627\u0644\u0635\u0641\u0648\u0641 \u0648\u0631\u062a\u0651\u0628\u0647\u0627",
-  "\u062a\u0628\u0642\u0649 \u0627\u0644\u0628\u0631\u0627\u0645\u062c \u0627\u0644\u062a\u064a \u062a\u0633\u062a\u062e\u062f\u0645 \u0645\u0644\u0641 CSV \u062a\u0639\u0645\u0644 \u062d\u064a\u0646 \u062a\u0636\u064a\u0641 \u0639\u0645\u0648\u062f\u064b\u0627\u060c \u0648\u064a\u0631\u064a\u0643 Frost Code \u0643\u064a\u0641 \u062a\u0642\u0631\u0624\u0647 (row[\"city\"])",
-  "\u062a\u064f\u0641\u062a\u062d \u0642\u0648\u0627\u0639\u062f \u0628\u064a\u0627\u0646\u0627\u062a SQLite \u0639\u0644\u0649 \u062c\u062f\u0627\u0648\u0644\u0647\u0627\u060c \u0645\u0639 \u0645\u0631\u0628\u0639 SQL \u064a\u0634\u063a\u0651\u0644 \u0627\u0633\u062a\u0639\u0644\u0627\u0645\u0627\u062a\u0643",
-  "\u062d\u064a\u0646 \u064a\u0643\u062a\u0628 \u0628\u0631\u0646\u0627\u0645\u062c\u0643 \u0641\u064a \u0645\u0644\u0641 CSV \u0627\u0644\u0645\u0641\u062a\u0648\u062d\u060c \u062a\u0638\u0647\u0631 \u0627\u0644\u0635\u0641\u0648\u0641 \u0627\u0644\u062c\u062f\u064a\u062f\u0629 \u0641\u0648\u0631\u064b\u0627",
-  "\u0641\u064a \u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0632\u0631 \u0644\u0644\u0628\u062d\u062b \u0639\u0646 \u062a\u062d\u062f\u064a\u062b\u0627\u062a\u060c \u0648\u064a\u064f\u0643\u0645\u0644 \u0627\u0644\u062a\u062d\u062f\u064a\u062b \u062a\u0646\u0632\u064a\u0644\u0647 \u0625\u0630\u0627 \u0627\u0646\u0642\u0637\u0639 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a"
+  "\u0627\u0644\u0642\u0648\u0627\u0626\u0645 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u062a\u064f\u0638\u0647\u0631 \u0627\u0644\u062d\u0631\u0648\u0641 \u0643\u0627\u0645\u0644\u0629: \u0644\u0645 \u062a\u0639\u062f \u0627\u0644\u0646\u0642\u0627\u0637 \u062a\u062d\u062a \u0627\u0644\u064a\u0627\u0621 \u0648\u0627\u0644\u0628\u0627\u0621 \u0648\u0627\u0644\u062c\u064a\u0645 \u062a\u064f\u0642\u0635",
+  "\u0635\u0627\u0631 \u0627\u0644\u0646\u0635 \u0627\u0644\u0639\u0631\u0628\u064a \u0641\u064a \u0627\u0644\u0637\u0631\u0641\u064a\u0629 \u0623\u0643\u0628\u0631 \u0648\u064a\u0637\u0627\u0628\u0642 \u0628\u0642\u064a\u0629 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",
+  "\u0645\u0624\u0642\u062a \u0627\u0644\u062a\u0634\u063a\u064a\u0644 \u062b\u0627\u0628\u062a \u0648\u0647\u0648 \u064a\u0639\u062f\u0651\u060c \u0648\u0623\u064a\u0642\u0648\u0646\u0629 \u0627\u0644\u062c\u0628\u0644 \u0628\u062c\u0627\u0646\u0628\u0647 \u0635\u0627\u0631\u062a \u062a\u0637\u0627\u0628\u0642 \u0623\u064a\u0642\u0648\u0646\u0629 \u0627\u0644\u062a\u0637\u0628\u064a\u0642"
  ],
  "full": {
-  "url": "https://github.com/Morexxe-sudo/frostcore-updates/releases/download/v2.25.0/Frost-Code-2.25.0-Setup.exe",
-  "size": 453859762,
-  "sha256": "b19417652d44547257c1f94f1fd73a657cd4361722ec37c4f482f732ea65e6bb"
+  "url": "https://github.com/Morexxe-sudo/frostcore-updates/releases/download/v2.25.1/Frost-Code-2.25.1-Setup.exe",
+  "size": 453862494,
+  "sha256": "70d26c6a14d7bca5421c44d0fab2eabbcd0eadac853772dcebb775ece8353ec1"
  }
 }
