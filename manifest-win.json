@@ -1,18 +1,49 @@
 {
- "version": "2.22.0",
+ "version": "2.25.0",
  "notes": [
-  "Apply keeps your own edits: the AI's change is fitted around what you typed, and you choose when both changed the same line",
-  "The assistant writes long programs and whole files without cutting them short, and you can apply several files at once",
-  "Long code in the chat is easier to read: line numbers, wrapped lines that stay indented, and an Open wide view",
-  "Paste or drop a screenshot into the chat for models that can see",
-  "See your program steps: slower, with a speed control, a sentence for each step, and click a line to jump there",
-  "Updates are small now: only the files that changed are downloaded, checked and put in place"
+  "CSV files open as a table: type rows in, add or rename columns, paste from Excel, filter and sort",
+  "Programs that use a CSV keep working when you add a column, and Frost Code shows how to read it (row[\"city\"])",
+  "SQLite databases open as their tables, with a SQL box that runs your queries",
+  "When your program writes the CSV you have open, the new rows show up right away",
+  "Settings has a Check for updates button, and updates resume if the internet drops"
  ],
- "base": "https://github.com/Morexxe-sudo/frostcore-updates/releases/download/v2.22.0/",
- "packs": [],
+ "base": "https://github.com/Morexxe-sudo/frostcore-updates/releases/download/v2.25.0/",
+ "packs": [
+  {
+   "from": "2.22.0",
+   "name": "FROSTCORE-2.22.0-to-2.25.0-win.fcpk",
+   "size": 85601551,
+   "sha256": "ff9e68d033bc5ae111129d79c9f9f1b544d36d650a9d215d636336e799d38517"
+  },
+  {
+   "from": "2.22.1",
+   "name": "FROSTCORE-2.22.1-to-2.25.0-win.fcpk",
+   "size": 8002192,
+   "sha256": "8def989fb0f4667c2ad04b8c94d910143c10938ffcf451b854e32363fab55840"
+  },
+  {
+   "from": "2.23.0",
+   "name": "FROSTCORE-2.23.0-to-2.25.0-win.fcpk",
+   "size": 1947648,
+   "sha256": "9528c94aa62e53baa38de89aca196cee43144274933c6aff0ecc607c2ef34029"
+  },
+  {
+   "from": "2.24.0",
+   "name": "FROSTCORE-2.24.0-to-2.25.0-win.fcpk",
+   "size": 1739665,
+   "sha256": "aad812bc7393470f9950c7ea14ab9871fefe0519a7616e7065b6b48d044b0258"
+  }
+ ],
+ "notes_ar": [
+  "\u062a\u064f\u0641\u062a\u062d \u0645\u0644\u0641\u0627\u062a CSV \u062c\u062f\u0648\u0644\u064b\u0627: \u0627\u0643\u062a\u0628 \u0627\u0644\u0635\u0641\u0648\u0641\u060c \u0648\u0623\u0636\u0641 \u0627\u0644\u0623\u0639\u0645\u062f\u0629 \u0623\u0648 \u0623\u0639\u062f \u062a\u0633\u0645\u064a\u062a\u0647\u0627\u060c \u0648\u0627\u0644\u0635\u0642 \u0645\u0646 Excel\u060c \u0648\u0635\u0641\u0650\u0651 \u0627\u0644\u0635\u0641\u0648\u0641 \u0648\u0631\u062a\u0651\u0628\u0647\u0627",
+  "\u062a\u0628\u0642\u0649 \u0627\u0644\u0628\u0631\u0627\u0645\u062c \u0627\u0644\u062a\u064a \u062a\u0633\u062a\u062e\u062f\u0645 \u0645\u0644\u0641 CSV \u062a\u0639\u0645\u0644 \u062d\u064a\u0646 \u062a\u0636\u064a\u0641 \u0639\u0645\u0648\u062f\u064b\u0627\u060c \u0648\u064a\u0631\u064a\u0643 Frost Code \u0643\u064a\u0641 \u062a\u0642\u0631\u0624\u0647 (row[\"city\"])",
+  "\u062a\u064f\u0641\u062a\u062d \u0642\u0648\u0627\u0639\u062f \u0628\u064a\u0627\u0646\u0627\u062a SQLite \u0639\u0644\u0649 \u062c\u062f\u0627\u0648\u0644\u0647\u0627\u060c \u0645\u0639 \u0645\u0631\u0628\u0639 SQL \u064a\u0634\u063a\u0651\u0644 \u0627\u0633\u062a\u0639\u0644\u0627\u0645\u0627\u062a\u0643",
+  "\u062d\u064a\u0646 \u064a\u0643\u062a\u0628 \u0628\u0631\u0646\u0627\u0645\u062c\u0643 \u0641\u064a \u0645\u0644\u0641 CSV \u0627\u0644\u0645\u0641\u062a\u0648\u062d\u060c \u062a\u0638\u0647\u0631 \u0627\u0644\u0635\u0641\u0648\u0641 \u0627\u0644\u062c\u062f\u064a\u062f\u0629 \u0641\u0648\u0631\u064b\u0627",
+  "\u0641\u064a \u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0632\u0631 \u0644\u0644\u0628\u062d\u062b \u0639\u0646 \u062a\u062d\u062f\u064a\u062b\u0627\u062a\u060c \u0648\u064a\u064f\u0643\u0645\u0644 \u0627\u0644\u062a\u062d\u062f\u064a\u062b \u062a\u0646\u0632\u064a\u0644\u0647 \u0625\u0630\u0627 \u0627\u0646\u0642\u0637\u0639 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a"
+ ],
  "full": {
-  "url": "https://github.com/Morexxe-sudo/frostcore-updates/releases/download/v2.22.0/FROSTCORE-2.22.0-Setup.exe",
-  "size": 447791305,
-  "sha256": "c09dd130bde0f2a1035e944f4e659abfd25201c75af4eb0f150c5cde7e63f397"
+  "url": "https://github.com/Morexxe-sudo/frostcore-updates/releases/download/v2.25.0/Frost-Code-2.25.0-Setup.exe",
+  "size": 453859762,
+  "sha256": "b19417652d44547257c1f94f1fd73a657cd4361722ec37c4f482f732ea65e6bb"
  }
 }
